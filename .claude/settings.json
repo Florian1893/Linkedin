@@ -3,7 +3,11 @@
     "allow": [
       "mcp__Notion__notion-query-data-sources",
       "Bash(git fetch *)",
-      "mcp__Notion"
+      "mcp__Notion",
+      "mcp__Notion__*",
+      "mcp__Notion__notion-update-page",
+      "mcp__Notion__notion-create-pages",
+      "mcp__Notion__notion-fetch"
     ]
   }
 }
