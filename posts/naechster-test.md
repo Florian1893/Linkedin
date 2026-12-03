@@ -16,7 +16,6 @@ Telefon.
 Termine.
 Oder etwas ganz anderes.
 
-Ein Wort reicht.
 Ich lese jede Antwort.
 
 ## Ablauf für den Test
@@ -30,6 +29,10 @@ Ich lese jede Antwort.
 ## Auswertung
 
 Unter 300 Impressions trotz diesem Ablauf: Das Konto wird gedrosselt. Dann Vernetzungsanfragen und allfällige Tools prüfen, eine Woche nur kommentieren. Über 1000: Die Verteilung läuft wieder, dann zurück zu den Geschichten, aber ohne Angebot in jedem Post (Regel 49).
+
+## Anpassung 03.12.
+
+"Ein Wort reicht." gestrichen, weil es nach Kommentar-Köder klingen kann (Authenticity Update März 2026, wissen/algorithmus-2026.md). "Ich lese jede Antwort." bleibt, das ist natürlich formuliert.
 
 ## Ehrlichkeit
 
