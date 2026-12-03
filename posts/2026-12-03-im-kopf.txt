@@ -1,11 +1,13 @@
+Dein Betrieb ist nicht langsam, weil ihr zu wenig arbeitet.
+Er ist langsam, weil zu viel in euren Köpfen bleibt.
+
 Ich habe in den letzten Wochen viel über Büros geschrieben.
 Über Offerten, die liegen bleiben.
 Über Chefs, die am Samstag im Büro sitzen.
 Über Listen mit dem Namen NEU_final.
 
-Dabei ist mir etwas aufgefallen.
-Fast nie fehlt es an Fleiss.
-Es fehlt ein Ort, an dem alle nachschauen können.
+Fast nie fehlte es an Fleiss.
+Es fehlte ein Ort, an dem alle nachschauen können.
 
 Der Chef weiss es.
 Die Bürokraft weiss es.
@@ -15,5 +17,5 @@ Darum kommt die Offerte erst nach 3 Tagen.
 Darum sitzt der Chef am Samstag im Büro.
 Darum heisst die Liste NEU_final.
 
-Ein Betrieb wird nicht langsam, weil zu wenig gearbeitet wird.
-Er wird langsam, weil zu viel im Kopf bleibt.
+Mehr Fleiss löst das nicht.
+Ein gemeinsamer Ort schon.
