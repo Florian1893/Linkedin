@@ -1,0 +1,60 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Inter';font-weight:400;src:url(inter-2.ttf) format('truetype');}
+@font-face{font-family:'Inter';font-weight:500;src:url(inter-3.ttf) format('truetype');}
+@font-face{font-family:'Inter';font-weight:800;src:url(inter-8.ttf) format('truetype');}
+@font-face{font-family:'Caveat';font-weight:700;src:url(caveat-700.ttf) format('truetype');}
+*{margin:0;padding:0;box-sizing:border-box;}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:radial-gradient(120% 95% at 28% 0%,#4a3b30 0%,#2c231c 52%,#1a1410 100%);font-family:'Inter',Helvetica,Arial,sans-serif;}
+svg.grain{position:absolute;left:0;top:0;width:1080px;height:1350px;mix-blend-mode:soft-light;opacity:.55;}
+.blatt{position:absolute;width:900px;height:500px;background:linear-gradient(172deg,#fdfcf8 0%,#f4f1ea 100%);box-shadow:0 36px 70px rgba(0,0,0,.55),0 6px 14px rgba(0,0,0,.35);padding:40px 56px;color:#1b1b1b;transform-origin:50% 50%;}
+#a{left:80px;top:90px;transform:rotate(-3deg);}
+#b{left:100px;top:640px;transform:rotate(2.5deg);}
+.firma{font-size:22px;font-weight:800;color:#2f4a3a;letter-spacing:-.2px;}
+.t{font-size:46px;font-weight:800;letter-spacing:-1.2px;margin-top:14px;}
+.nr{font-size:22px;color:#7a776f;margin-top:6px;}
+.z{display:flex;justify-content:space-between;font-size:26px;margin-top:18px;border-bottom:2px solid #e6e2da;padding-bottom:12px;}
+.z span:first-child{color:#7a776f;}
+.tot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:28px;border-top:3px solid #1b1b1b;padding-top:18px;}
+.tot .l{font-size:26px;font-weight:800;}
+.tot .v{font-size:56px;font-weight:800;letter-spacing:-1.5px;font-variant-numeric:tabular-nums;}
+.von{position:absolute;right:56px;top:44px;font-size:22px;color:#7a776f;}
+.rot{position:absolute;font-family:'Caveat',cursive;font-weight:700;color:#ff6b5e;white-space:nowrap;line-height:1;transform-origin:0 0;font-size:84px;transform:rotate(-4deg);}
+svg.mk{position:absolute;left:0;top:0;width:900px;height:500px;overflow:visible;pointer-events:none;}
+</style></head><body>
+<div class="s" id="s">
+  <svg class="grain" viewBox="0 0 1080 1350"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.21" numOctaves="3" seed="91"/><feColorMatrix type="saturate" values="0"/></filter><rect width="1080" height="1350" filter="url(#g)"/></svg>
+  <div class="blatt" id="a">
+    <div class="firma">Dein Betrieb</div>
+    <div class="t">Offerte</div><div class="nr">Nr. 2026-311 &#183; Mittwoch</div>
+    <div class="z"><span>Kunde</span><span>Herr L&#252;thi</span></div>
+    <div class="z"><span>Objekt</span><span>Badumbau</span></div>
+    <div class="tot"><span class="l">Total CHF</span><span class="v" id="va">14'800.&#8211;</span></div>
+    <div class="von">Erstellt von: Sandra</div>
+    <svg class="mk" id="mka" viewBox="0 0 900 500"></svg>
+  </div>
+  <div class="blatt" id="b">
+    <div class="firma">Dein Betrieb</div>
+    <div class="t">Offerte</div><div class="nr">Nr. 2026-314 &#183; Donnerstag</div>
+    <div class="z"><span>Kunde</span><span>Herr L&#252;thi</span></div>
+    <div class="z"><span>Objekt</span><span>Badumbau</span></div>
+    <div class="tot"><span class="l">Total CHF</span><span class="v" id="vb">12'800.&#8211;</span></div>
+    <div class="von">Erstellt von: Marco</div>
+    <svg class="mk" id="mkb" viewBox="0 0 900 500"></svg>
+  </div>
+  <div class="rot" style="left:70px;top:1210px">Gleicher Kunde. Gleiches Bad.</div>
+</div>
+<script>
+document.fonts.ready.then(()=>{
+  const red='#d22c22';
+  [['a','va','mka'],['b','vb','mkb']].forEach(([pid,vid,mid])=>{
+    const p=document.getElementById(pid);const t=p.style.transform;p.style.transform='none';
+    const P=p.getBoundingClientRect(),R=document.getElementById(vid).getBoundingClientRect();
+    const cx=(R.left+R.right)/2-P.left, cy=(R.top+R.bottom)/2-P.top+2, rx=R.width/2+26, ry=R.height/2+16;const q=[];
+    for(let i=0;i<=72;i++){const a=2.5+(i/72)*Math.PI*2*1.07;const w=1+0.03*Math.sin(a*2.2+0.5);q.push((i?'L':'M')+(cx+Math.cos(a)*rx*w).toFixed(1)+' '+(cy+Math.sin(a)*ry*w).toFixed(1));}
+    document.getElementById(mid).innerHTML=`<path d="${q.join(' ')}" fill="none" stroke="${red}" stroke-width="8" stroke-linecap="round" opacity=".9"/>`;
+    p.style.transform='';
+  });
+  window.__ok=true;
+});
+</script></body></html>
