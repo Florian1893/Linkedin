@@ -54,7 +54,7 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 
 **Ausloeser (Florian 17.12. und 20.12.2026):** Die Vorlage "gestandene Unternehmen" vom 19.11. brachte 0 Antworten auf 35 Nachrichten, auch nach FU1 ("Diese nachricht zieht nicht"). Florian wollte einen ganz anderen Text mit Proof-Teil (Testimonial Diego Accotto, R. Quadri AG, steht auf betriebsflow.ch). Kuechentisch-Fassung vom 17.12. verworfen. Vorlage ist eine eingegangene DM von Jakob (Money-Making Sprint): "das als vorlage", "mach noch mehr wie die vorlage", "weniger ki generiert", "mach das sehr ähnlich". Endfassung von Florian selbst angepasst (8 statt 10 Stunden, Satz zu Zeit und Geld), erstmals an Burim Zogaj #203 am 20.12.
 
-> Hey [Name], sehr nice, dass wir jetzt vernetzt sind!
+> Hey [Name], cool, dass wir jetzt vernetzt sind!
 >
 > [Optional: Dein Post zu [Thema] find ich mega, weil [sein Punkt]. Bei duennem Profil weglassen.]
 >
@@ -85,6 +85,7 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 - Ehrlichkeit: Diego ist der einzige belegte Fall ("Ein Kundenbeispiel", nicht "ein paar"). Zahl nur aus seinem Zitat. Geld-zurueck-Garantie ja (freigegeben 19.11.), kein Schadensersatz.
 - Aufzaehlungen mit Punkt statt Gedankenstrich.
 - Ich-Form (Florian 20.12.: "schreib in der ich form"), kein "wir".
+- Opener "cool" statt "sehr nice" (Florian 20.12.: "schreibe statt nice cool am anfang"). Burim #203 hat noch "sehr nice" bekommen.
 - Kein "mit KI" im Text (Florian 20.12.: "nicht einfach mit ki das schreibt jeder"). Der Basiert-auf-Block zeigt, was Florian konkret anders macht.
 - Basiert-auf-Block bewusst allgemein gehalten (Florian 20.12.: "schon allgemeiner"), von Florian als Variante B gewaehlt. Verworfen: KI-Fassung, Bau-Erfahrung, Fixpreis/Freigabe, Aufmass/Ausfuehrung/Abnahme, Plattenleger/Kantonalbank, 20 Minuten Klartext.
 - FU1 zu dieser Vorlage ist noch offen.
