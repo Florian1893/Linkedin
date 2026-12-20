@@ -16,6 +16,8 @@ Verbindliche Struktur fuer jede Cold-Outreach-Erstnachricht. Von Florian freigeg
 - **Kein eigener Betrieb (Florian 13.10.2026, Fall René Widmer #137):** Hat der Kontakt keinen eigenen Betrieb (Berater, Angestellter, Stellensuchender), NICHT die Pitch-Erstnachricht schicken. Stattdessen eine kurze freundliche Nachricht mit echtem Interesse an seiner Arbeit, einer konkreten Frage dazu und einem Satz, was Florian macht. Kein Angebot, kein FU1-Template. Ziel: Beziehung und Empfehlungen.
 - **Kein fertiges Tool versprechen (Florian 15.10.2026, Fall Daniel Galantucci #106):** Florian verkauft kein fertiges Produkt. Fragt jemand nach "dem Tool" und seinem Preis, klarstellen: Ablaeufe werden nach der Analyse passend fuer den Betrieb gebaut, was moeglich ist (z.B. Anbindung an Sorba, SwissSoft), zeigt erst die Analyse. Preis: Analyse und erster Prozess gratis, weitere Prozesse einmalig 1500 bis 3000 Fr. je nach Umfang, keine Jahresgebuehr, Toolkosten vorher sichtbar.
 
+- **Profil rein, Nachricht raus (Florian 20.12.2026):** "ich schicke dir das profil und du schreibst die nachricht, keine follow ups hier!!" Auf ein eingefuegtes Profil NUR die Erstnachricht liefern. Keine FU1-Texte, keine Zusatzbloecke ungefragt in den Chat. FU1 nur, wenn Florian ausdruecklich danach fragt ("follow ups").
+
 ## Das Offer in einem Satz
 
 > Ich analysiere jeden Handwerksbetrieb individuell und automatisiere genau die Ablaeufe, die dort am meisten Zeit fressen, damit bei gleichem Team mehr Profit uebrig bleibt.
