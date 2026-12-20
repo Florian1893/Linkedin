@@ -88,7 +88,25 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 - Opener "cool" statt "sehr nice" (Florian 20.12.: "schreibe statt nice cool am anfang"). Burim #203 hat noch "sehr nice" bekommen.
 - Kein "mit KI" im Text (Florian 20.12.: "nicht einfach mit ki das schreibt jeder"). Der Basiert-auf-Block zeigt, was Florian konkret anders macht.
 - Basiert-auf-Block bewusst allgemein gehalten (Florian 20.12.: "schon allgemeiner"), von Florian als Variante B gewaehlt. Verworfen: KI-Fassung, Bau-Erfahrung, Fixpreis/Freigabe, Aufmass/Ausfuehrung/Abnahme, Plattenleger/Kantonalbank, 20 Minuten Klartext.
-- FU1 zu dieser Vorlage ist noch offen.
+- FU1 zu dieser Vorlage (ab 20.12.2026, Jury-Sieger aus 3 Texter-Entwuerfen, Winkel Humor mit Rueckgriff auf die Zerreissen-Zeile):
+
+> Hey [Name],
+>
+> ich melde mich nochmals kurz, weil du mich ja nur öffentlich zerreissen kannst, wenn wir vorher wenigstens telefoniert haben 😄
+>
+> Falls dich das mit den 8 Stunden reizt, reicht mir ein kurzes Ja und ich schicke dir einen Terminvorschlag. Und wenn es gerade nicht passt, ist ein Nein genauso okay, dann lasse ich dich in Ruhe.
+>
+> Gruss Florian
+
+  Alternative (Winkel minimal, Daumen reicht):
+
+> Hey [Name],
+>
+> meine letzte Nachricht war ziemlich lang, darum mache ich es dir jetzt einfach. Wenn du sehen willst, wo bei euch die 8 Stunden Büroarbeit pro Woche liegen, schreib mir kurz Ja, und wenn es gerade nicht passt, ist mir ein Nein genauso recht. Ein Daumen hoch oder runter reicht auch 🙂
+>
+> Gruss Florian
+
+  Verbrannt und nicht mehr verwenden: das FU1 vom 01.12. ("Mein Vorschlag steht: Wir schauen uns zusammen kostenlos an, wo Automation und KI ..."), 0 Antworten.
 
 ## Erstnachricht ab 09.11.2026 (abgeloest am 19.11. und 20.12.2026)
 
