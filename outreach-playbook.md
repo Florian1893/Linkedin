@@ -50,7 +50,40 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 
 **MERKE:** Ein geliehenes Warum hoert man beim Sprechen sofort. Wenn Claude eine Motivation formuliert, die Florian nicht selber so empfindet, muss das ausdruecklich gekennzeichnet und von Florian bestaetigt oder ersetzt werden.
 
-## Erstnachricht ab 09.11.2026 (aktuelle Endfassung, neues Angebot)
+## Erstnachricht ab 20.12.2026 (KMU-Vorlage im Stil der Money-Making-Sprint-DM, aktuelle Fassung)
+
+**Ausloeser (Florian 17.12. und 20.12.2026):** Die Vorlage "gestandene Unternehmen" vom 19.11. brachte 0 Antworten auf 35 Nachrichten, auch nach FU1 ("Diese nachricht zieht nicht"). Florian wollte einen ganz anderen Text mit Proof-Teil (Testimonial von Diego Accotto, R. Quadri AG, steht auf betriebsflow.ch). Die Kuechentisch-Fassung vom 17.12. hat er verworfen ("nein wieder die Nachricht auspacken von früher für KMU") und eine eingegangene DM von Jakob (Money-Making Sprint) als Vorlage vorgegeben ("das als vorlage"). Aufbau uebernommen: konkretes Angebot als Frage, Risikoumkehr, wer ich bin, Proof, Mechanik, Selbstironie, Call mit Gratis-Tipps.
+
+> Hallo [Name]
+>
+> Cool, dass wir jetzt connected sind 😊
+>
+> [Ice Breaker: Bezug auf seinen Post oder sein Profil, mit "weil ..."]
+>
+> Spontaner Vorschlag: Wärst du offen dafür, dass ich dir zeige, wie ihr im Büro jede Woche gut 10 Stunden einspart?
+>
+> Das Ziel legen wir zusammen fest. Erreichen wir es nicht messbar, bekommst du dein Geld zurück.
+>
+> Kurz zu mir: Ich bin gelernter Plattenleger und richte heute für Schweizer KMU KI im Büro ein. Anfragen, Offerten und das Nachfassen liegen danach als Entwurf bereit, und ihr gebt nur noch frei.
+>
+> Ein Beispiel ist das Gipsergeschäft R. Quadri AG in Ennenda. Der Inhaber Diego Accotto sagt:
+>
+> «Die Offerten-App ist bei uns jeden Tag im Einsatz und spart uns über 10 Stunden Büroarbeit pro Woche.»
+>
+> Dafür schaue ich mir zuerst eure Abläufe an, richte die KI mit eurem Wissen ein und schule dein Team direkt bei euch im Betrieb.
+>
+> Und falls ich nur heisse Luft rede, darfst du mich danach gerne öffentlich auf LinkedIn auseinandernehmen 🙏
+>
+> Hast du Lust auf einen kurzen Call, in dem wir schauen, wo bei euch die grössten Hebel liegen? Ein paar Tipps, die du auch ohne mich umsetzen kannst, gebe ich dir so oder so mit.
+>
+> Gruss Florian
+
+- Bei Gipsern: "Ein Beispiel ist ein Gipsergeschäft wie eures, die R. Quadri AG in Ennenda."
+- Duennes Profil ohne Posts: Ice-Breaker-Zeile weglassen, nur der Opener.
+- Ehrlichkeit: Diego ist der einzige belegte Fall, keine weiteren Kundenbeispiele erfinden. Zahl nur aus seinem Zitat. Geld-zurueck-Garantie im Wortlaut vom 19.11. (von Florian freigegeben), keine weitergehenden Versprechen wie Schadensersatz.
+- FU1 zu dieser Vorlage ist noch offen.
+
+## Erstnachricht ab 09.11.2026 (abgeloest am 19.11. und 20.12.2026)
 
 **Angebotswechsel (Florian 09.11.2026):** "mein angebot bisschen abaendere auf eine basis einrichtung von claude wo der inhaber ueber chat alles bekommt und dann upsell das dashboard. Ich will dazu nicht eine kostenlose analyse anbieten sondern beispiele zeigen." Praezisiert am selben Tag: "komme in der dm auf den punkt das ich ein bueroassistenten einrichte der per sprachmemo steuerbar ist und alles fuer dich vorbereitet. mails beantwortet und in entwuerfe ablegt. offerten vorbereitet und kalendereintraege selbstaendig macht usw." Danach: "sie muessen verstehen dass er noch mehr kann als nur diese beispiele. will ich keine beispiele schicken ein anderer nobrainer muss her und passe die nachricht aehnlich an die alte an".
 
