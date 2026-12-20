@@ -65,16 +65,16 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 >
 > Ich bin Florian & Gründer von BetriebsFlow.
 >
-> Ich helfe Schweizer KMU dabei, den Papierkram und die Abläufe, die im Büro Zeit und Geld kosten, ein für alle Mal mit KI in den Griff zu bekommen.
+> Ich helfe Schweizer KMU dabei, den Papierkram und die Abläufe, die im Büro Zeit und Geld kosten, ein für alle Mal in den Griff zu bekommen.
 >
 > Ein Kundenbeispiel:
 > • R. Quadri AG (Gipser, Ennenda): Offerte abends am Schreibtisch → Offerte aus der Sprachnotiz
 > • Inhaber Diego Accotto: über 10 Stunden weniger Büroarbeit pro Woche
 >
 > Das Ganze basiert auf
-> • einer Analyse eurer Abläufe,
-> • einer KI, die ich mit eurem Wissen einrichte,
-> • und einer Schulung, die ich 1:1 bei euch im Betrieb mache.
+> • einem Blick auf eure Abläufe von jemandem, der selber vom Bau kommt,
+> • Vorlagen mit euren eigenen Positionen, Preisen und Begriffen, in den Programmen, die ihr schon habt,
+> • und einer Schulung bei euch im Betrieb, mit Fällen aus eurer laufenden Woche.
 >
 > Und falls ich nur Seich erzähle, darfst du mich danach gerne öffentlich auf LinkedIn zerreissen 🙏
 >
@@ -84,6 +84,8 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 
 - Ehrlichkeit: Diego ist der einzige belegte Fall ("Ein Kundenbeispiel", nicht "ein paar"). Zahl nur aus seinem Zitat. Geld-zurueck-Garantie ja (freigegeben 19.11.), kein Schadensersatz.
 - Aufzaehlungen mit Punkt statt Gedankenstrich.
+- Kein "mit KI" im Text (Florian 20.12.: "nicht einfach mit ki das schreibt jeder"). Der Basiert-auf-Block zeigt, was Florian konkret anders macht.
+- Alternative fuer den Basiert-auf-Block: "einem Fixpreis, den du kennst, bevor ich anfange," / "Abläufen mit euren eigenen Positionen und Preisen, in Mail, Kalender und Ablage, die ihr schon habt," / "und der Regel, dass nichts rausgeht, bevor jemand von euch es freigegeben hat."
 - FU1 zu dieser Vorlage ist noch offen.
 
 ## Erstnachricht ab 09.11.2026 (abgeloest am 19.11. und 20.12.2026)
