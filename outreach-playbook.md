@@ -71,19 +71,20 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 > • R. Quadri AG (Gipser, Ennenda): Offerte abends am Schreibtisch → Offerte aus der Sprachnotiz
 > • Inhaber Diego Accotto: über 10 Stunden weniger Büroarbeit pro Woche
 >
-> Das Ganze basiert auf
-> • einer klaren Bestandesaufnahme, wo bei euch Zeit und Geld liegen bleiben,
-> • einer Lösung, die auf euren Betrieb zugeschnitten ist und nicht von der Stange kommt,
-> • und einer Umsetzung, die wir 1:1 zusammen mit deinem Team machen.
+> So gehe ich vor:
+> • Ich schaue mit dir an, wo bei euch Zeit und Geld liegen bleiben.
+> • Ich baue eine Lösung, die auf euren Betrieb zugeschnitten ist und nicht von der Stange kommt.
+> • Ich setze sie 1:1 mit deinem Team um.
 >
 > Und falls ich nur Seich erzähle, darfst du mich danach gerne öffentlich auf LinkedIn zerreissen 🙏
 >
-> Hast du Bock auf einen kurzen Call? Dann schauen wir, wo bei euch die grössten Hebel sind, und ein paar Tipps, die du auch ohne mich umsetzen kannst, gebe ich dir sowieso mit.
+> Hast du Bock auf einen kurzen Call? Dann zeige ich dir, wo bei euch die grössten Hebel sind, und ein paar Tipps, die du auch ohne mich umsetzen kannst, gebe ich dir sowieso mit.
 >
 > Gruss Florian
 
 - Ehrlichkeit: Diego ist der einzige belegte Fall ("Ein Kundenbeispiel", nicht "ein paar"). Zahl nur aus seinem Zitat. Geld-zurueck-Garantie ja (freigegeben 19.11.), kein Schadensersatz.
 - Aufzaehlungen mit Punkt statt Gedankenstrich.
+- Ich-Form (Florian 20.12.: "schreib in der ich form"), kein "wir".
 - Kein "mit KI" im Text (Florian 20.12.: "nicht einfach mit ki das schreibt jeder"). Der Basiert-auf-Block zeigt, was Florian konkret anders macht.
 - Basiert-auf-Block bewusst allgemein gehalten (Florian 20.12.: "schon allgemeiner"), von Florian als Variante B gewaehlt. Verworfen: KI-Fassung, Bau-Erfahrung, Fixpreis/Freigabe, Aufmass/Ausfuehrung/Abnahme, Plattenleger/Kantonalbank, 20 Minuten Klartext.
 - FU1 zu dieser Vorlage ist noch offen.
