@@ -74,7 +74,7 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 > So gehe ich vor:
 > • Ich schaue mit dir an, wo bei euch Zeit und Geld liegen bleiben.
 > • Ich baue eine Lösung, die auf euren Betrieb zugeschnitten ist und nicht von der Stange kommt.
-> • Ich setze sie 1:1 mit deinem Team um.
+> • Ich setze sie 1:1 mit dir um, und wenn du ein Team hast, nehme ich es gleich mit.
 >
 > Und falls ich nur Seich erzähle, darfst du mich danach gerne öffentlich auf LinkedIn zerreissen 🙏
 >
