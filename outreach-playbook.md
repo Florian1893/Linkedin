@@ -72,9 +72,9 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 > • Inhaber Diego Accotto: über 10 Stunden weniger Büroarbeit pro Woche
 >
 > Das Ganze basiert auf
-> • einem Blick auf eure Abläufe von jemandem, der selber vom Bau kommt,
-> • Vorlagen mit euren eigenen Positionen, Preisen und Begriffen, in den Programmen, die ihr schon habt,
-> • und einer Schulung bei euch im Betrieb, mit Fällen aus eurer laufenden Woche.
+> • einer klaren Bestandesaufnahme, wo bei euch Zeit und Geld liegen bleiben,
+> • einer Lösung, die auf euren Betrieb zugeschnitten ist und nicht von der Stange kommt,
+> • und einer Umsetzung, die wir 1:1 zusammen mit deinem Team machen.
 >
 > Und falls ich nur Seich erzähle, darfst du mich danach gerne öffentlich auf LinkedIn zerreissen 🙏
 >
@@ -85,7 +85,7 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 - Ehrlichkeit: Diego ist der einzige belegte Fall ("Ein Kundenbeispiel", nicht "ein paar"). Zahl nur aus seinem Zitat. Geld-zurueck-Garantie ja (freigegeben 19.11.), kein Schadensersatz.
 - Aufzaehlungen mit Punkt statt Gedankenstrich.
 - Kein "mit KI" im Text (Florian 20.12.: "nicht einfach mit ki das schreibt jeder"). Der Basiert-auf-Block zeigt, was Florian konkret anders macht.
-- Alternative fuer den Basiert-auf-Block: "einem Fixpreis, den du kennst, bevor ich anfange," / "Abläufen mit euren eigenen Positionen und Preisen, in Mail, Kalender und Ablage, die ihr schon habt," / "und der Regel, dass nichts rausgeht, bevor jemand von euch es freigegeben hat."
+- Basiert-auf-Block bewusst allgemein gehalten (Florian 20.12.: "schon allgemeiner"), von Florian als Variante B gewaehlt. Verworfen: KI-Fassung, Bau-Erfahrung, Fixpreis/Freigabe, Aufmass/Ausfuehrung/Abnahme, Plattenleger/Kantonalbank, 20 Minuten Klartext.
 - FU1 zu dieser Vorlage ist noch offen.
 
 ## Erstnachricht ab 09.11.2026 (abgeloest am 19.11. und 20.12.2026)
