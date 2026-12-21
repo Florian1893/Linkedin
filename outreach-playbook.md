@@ -108,7 +108,7 @@ Fuer gesprochene Formate und ueberall dort, wo es persoenlich werden soll, ist F
 >
 > Gruss Florian
 
-  Verbrannt und nicht mehr verwenden: das FU1 vom 01.12. ("Mein Vorschlag steht: Wir schauen uns zusammen kostenlos an, wo Automation und KI ..."), 0 Antworten.
+  Fuer Leads mit der alten Vorlage gestandene Unternehmen bleibt das FU1 vom 01.12. gueltig (Florian 21.12.: "alter follow up"). Nicht fuer die neue KMU-Vorlage verwenden: das FU1 vom 01.12. ("Mein Vorschlag steht: Wir schauen uns zusammen kostenlos an, wo Automation und KI ..."), 0 Antworten.
 
 ## Erstnachricht ab 09.11.2026 (abgeloest am 19.11. und 20.12.2026)
 
